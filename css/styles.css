@@ -1,0 +1,231 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+}
+body {
+  background-color: #fafafa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  overflow: hidden;
+}
+.figure {
+  top: 0;
+  left: -7rem;
+  position: absolute;
+  width: 32rem;
+  height: 85%;
+  border-radius: 0 0 309px 300px;
+  background: linear-gradient(
+    204deg,
+    rgba(206, 65, 255, 1) 35%,
+    rgba(145, 59, 255, 1) 100%
+  );
+}
+.phone-content {
+  border: 0px;
+  border-radius: 50px;
+}
+
+.container {
+  z-index: 99;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 70%;
+}
+.phone-container {
+  width: 18rem;
+  height: 41rem;
+  padding: 0 10px;
+  background-color: #fff;
+  border-radius: 35px;
+  box-shadow: 9px 11px 23px -2px rgba(0, 0, 0, 0.15);
+}
+.rectangulo {
+  position: relative;
+  border-radius: 50px;
+  background-color: #fff;
+  width: 10rem;
+  height: 2rem;
+  z-index: 9999;
+  left: 66px;
+}
+.phone-head {
+  display: flex;
+  background: linear-gradient(
+    204deg,
+    rgba(206, 65, 255, 1) 35%,
+    rgba(145, 59, 255, 1) 100%
+  );
+  position: relative;
+  top: -21px;
+  padding: 32px 5px 10px 13px;
+  border-radius: 29px 29px 5px 5px;
+  align-items: center;
+}
+.back {
+  width: 13px;
+}
+.name-head span {
+  color: #c2c3c4;
+  font-size: x-small;
+  font-weight: normal;
+  letter-spacing: 1px;
+}
+.avatar {
+  border-radius: 100px;
+  width: 22px;
+  margin: 10px;
+  -webkit-box-shadow: 0px 0px 0px 3px #ffffff;
+  box-shadow: 0px 0px 0px 3px #ffffff;
+}
+h4 {
+  font-size: 12px;
+  color: #fff;
+  letter-spacing: 1px;
+  line-height: 12px;
+}
+
+.menu-icon {
+  padding-left: 5rem;
+}
+.phone-chat {
+  background-color: #fafafa;
+  padding: 7px;
+  position: relative;
+  height: 33rem;
+  top: -20px;
+  border-radius: 0 0 29px 29px;
+}
+
+.msg-friend {
+  font-weight: normal;
+  font-size: 11px;
+  color: rgb(145, 59, 255);
+  margin-right: 5rem;
+}
+.msg-friend p {
+  background-color: #ede5f4;
+  border-radius: 14px;
+  padding: 9px;
+  margin-bottom: 10px;
+  line-height: 17px;
+}
+.msg-user {
+  margin-left: 5rem;
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+  color: #333333;
+  font-weight: normal;
+  font-size: 11px;
+}
+.msg-img {
+  margin-block: 6px;
+}
+.msg-img img {
+  width: 3rem;
+  height: auto;
+  border-radius: 13px;
+}
+.msg-user p {
+  border-radius: 14px;
+  padding: 9px;
+  margin-bottom: 10px;
+  line-height: 17px;
+  background-color: #fff;
+  box-shadow: 0px 4px 21px 0px rgba(0, 0, 0, 0.1);
+}
+.offer div {
+  margin-bottom: 10px;
+  background: linear-gradient(
+    93deg,
+    rgba(206, 65, 255, 1) 38%,
+    rgba(145, 59, 255, 1) 78%
+  );
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  color: rgba(240, 248, 255, 0.795);
+}
+.offer .icon {
+  width: 21px;
+  margin-inline: 10px;
+}
+.number,
+.numberr {
+  color: #fff !important;
+  font-size: large;
+  font-weight: bold;
+}
+.number {
+  margin-left: 2rem;
+}
+.numberr {
+  margin-left: 3rem;
+}
+.type-msg {
+  display: flex;
+  align-items: center;
+  margin-top: 1rem;
+}
+textarea {
+  height: 17px;
+  width: 215px;
+  resize: none;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  padding-block: 10px;
+  padding-inline-start: 20px;
+  border: none;
+  margin-right: 7px;
+}
+.arrow .icon-tabler-send-2 {
+  width: 25px;
+  height: 25px;
+  padding: 6px;
+}
+.arrow {
+  display: flex;
+  background-color: #333333;
+  border-radius: 50%;
+}
+.text-explain {
+  width: 50%;
+  margin-left: 7rem;
+  color: #333333;
+}
+.text-explain h1 {
+  font-size: 50px;
+  letter-spacing: 1px;
+  margin-bottom: 2rem;
+}
+.text-explain p {
+  letter-spacing: 1px;
+  color: #33333396;
+  line-height: 26px;
+  font-weight: normal;
+}
+.attribution a {
+  color: #913bff;
+  text-decoration: none;
+}
+.figure-two {
+  bottom: 0;
+  right: -7rem;
+  position: absolute;
+  width: 32rem;
+  height: 85%;
+  border-radius: 300px 300px 0 0;
+  background: rgba(208, 65, 255, 0.07);
+}
+footer {
+  position: absolute;
+  bottom: 0;
+  font-size: 11px;
+  text-align: center;
+}
